@@ -58,7 +58,7 @@ Enforce mechanically in `check_verdict.py`:
 - **4-camera pre-merge guard:** any branch changing global lighting, paint, glass, or `>= 4` cameras must pass a full-size side-by-side check on 4 hero views (`front_34`, `front`, `side`, `doors_open`) against `best` before merging to `main`.
 - **Canonical Repeat-Faults Ledger (`docs/EXPERIMENTS.md`):** track every repeating defect under one stable ID (`F1..Fn`) with a **script-checked attempt counter** and stamp its tier into each fixer brief:
   - **`T1`:** surgical single-layer fix (`<= 2` defects per root cause; no shotgun passes).
-  - **`T2`:** bare-substrate/AOV diagnosis + quantitative delta vs `refs/engineering/` + isolated `< 10 s` 1:1 macro bench proof before full-car capture.
+  - **`T2`:** bare-substrate/AOV diagnosis + quantitative delta vs `refs/engineering/` + isolated `< 10 s` 1:1 macro bench proof before full-car capture. If a material or light looks fake and the cause is unclear, make a look target first ([`look-targets.md`](look-targets.md)).
   - **`T3`:** **scalar/parameter tweaks forbidden** — diff-verified structural/representation upgrade proven on an isolated bench.
   - **`T4`:** hard stop (`PLATEAU-CAPPED`) with root-cause evidence; move to the next bottleneck.
 - **Structural walls:** dispatch 2 independent cross-family researchers with falsification-first rules (*"nothing holds up"* is a valid win) and gate major optimizations on an admitted ROI bar (e.g. `>= 1.3×` speedup) before implementing.

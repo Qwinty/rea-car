@@ -59,6 +59,14 @@ Judges from two model families compare each version with the best one so far, wi
 |---|---|
 | ![Early see-through view: a green glass shell with little inside](images/inside-early.jpg) | ![Late see-through view: suspension, tub, V12 and gearbox](images/inside-late.jpg) |
 
+### When something looks fake
+
+A render of the car is turned into a photograph by an image generator, with the same camera and the same shapes. Next to each other, the two show what is missing. The generated picture is only a reference: it never ships, and it never decides a shape.
+
+| Our render | Generated reference |
+|---|---|
+| ![Exhaust pipes in even bright orange, like plastic](images/look-render.jpg) | ![The same pipes in cherry red, dark and stained near the flange](images/look-target.jpg) |
+
 ### Sound without samples
 
 The firing order, the pipes and the hall are computed, then measured against recordings of the real car.
@@ -73,6 +81,7 @@ The firing order, the pipes and the hall are computed, then measured against rec
 | [`fact-sheet-and-refs.md`](references/fact-sheet-and-refs.md) | 0 | Fact sheet, exact trim and market, measuring from video frames, keeping references apart |
 | [`car-architecture-and-lint.md`](references/car-architecture-and-lint.md) | 1 | Coordinates, who builds which zone, clay preview, the linter rules |
 | [`webgpu-and-mobile.md`](references/webgpu-and-mobile.md) | 2 | One material model for both renderers, the browser's limit for stored shaders, traps on phones |
+| [`look-targets.md`](references/look-targets.md) | 2, 4 | Reference pictures from your own renders: how to ask for them, what to trust, how to measure against them |
 | [`engine-audio-dsp.md`](references/engine-audio-dsp.md) | 3 | V12, V10, V8, flat-six, rotary, turbo and electric; sound checks; a mixer to find a bad layer |
 | [`automotive-gauntlet.md`](references/automotive-gauntlet.md) | 4 | Cameras, scoring rules, blind comparison, what to do when the score stops rising |
 | [`compute-backends.md`](references/compute-backends.md) | optional | Sharing one graphics card, quiet benchmarks, rented machines |

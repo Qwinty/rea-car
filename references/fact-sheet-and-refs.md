@@ -42,4 +42,6 @@ Never mix geometry references with mood/lighting references:
 | `refs/lookdev/` | Studio lighting photographs, material close-ups, optional synthetic lookdev targets | Lighting mood, reflection falloff, paint flake/weave feel **only** — **never** measure geometry, proportions, or regional trim from lookdev images |
 | `refs/holdout/` | Unseen stock photographs (matching key camera angles) + 1 early mediocre clay/basic render (`control_mediocre.jpg`) | Reserved exclusively for blind judge calibration — never inspected by geometry builders |
 
+Synthetic look targets made from your own renders: how to ask for, check and use them is in [`look-targets.md`](look-targets.md).
+
 For audio references in `refs/audio/`, verify the exact driving regime before trusting a clip (e.g., confirm a rev-limiter recording is a **held pedal** on cutoff, not a driver pumping the throttle).

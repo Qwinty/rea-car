@@ -20,6 +20,7 @@ Build an interactive, procedurally modeled, dual-renderer WebGPU car with synthe
 | **0. Dossier & Refs** | Factory fact sheet, market/trim lock, 4K video frame extraction, photogrammetry, ref quarantine | [`references/fact-sheet-and-refs.md`](references/fact-sheet-and-refs.md) |
 | **1. Skeleton & CAD-Lint** | Right-handed coordinate ABI, `car-core`, zone split map, 19-rule `car-lint`, 3 s CPU clay preview | [`references/car-architecture-and-lint.md`](references/car-architecture-and-lint.md) |
 | **2. Dual-Renderer WebGPU** | Shared BSDF path tracer (oracle) + real-time rasterizer, `<= 5.3 MB` shader cache budget, mobile renderer | [`references/webgpu-and-mobile.md`](references/webgpu-and-mobile.md) |
+| **2 & 4. Look Targets** | When a material, light or effect looks fake: own render → generated photograph at the same camera → measured gap list | [`references/look-targets.md`](references/look-targets.md) |
 | **3. Powertrain Audio DSP** | Generalized ICE/hybrid/EV synthesis, order/valve/limiter/binaural gates, interactive HTML mixer | [`references/engine-audio-dsp.md`](references/engine-audio-dsp.md) |
 | **4. G1–G6 Gauntlet** | 13+1 parametric camera rig, integer 1–10 blind judges, pairwise A/B vs `best`, `T1→T4` escalation | [`references/automotive-gauntlet.md`](references/automotive-gauntlet.md) |
 | **Optional: Offload & Scale** | GPU broker, quiet benchmarks, pooled build slots, pluggable SSH / Vast.ai / RunPod offload | [`references/compute-backends.md`](references/compute-backends.md) |
