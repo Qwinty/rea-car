@@ -4,11 +4,11 @@ Read this in Phase 2 when a material, light or effect looks fake and nobody can 
 
 A **look target** is a generated picture of your own scene as it should look. It has the same camera and the same shapes as your render, so the two can be laid side by side and measured patch by patch. A found photograph cannot give that.
 
-| Our render | Look target made from it |
-| --- | --- |
-| ![Exhaust pipes in even bright orange, like plastic](../images/look-render.jpg) | ![The same pipes in cherry red, dark and stained near the flange](../images/look-target.jpg) |
+| Our render | Look target made from it | Our render after the change |
+| --- | --- | --- |
+| ![Exhaust pipes in even bright orange, like plastic](../images/look-render.jpg) | ![The same pipes in cherry red, dark and stained near the flange](../images/look-target.jpg) | ![The new render: cherry red pipes, dark and stained near the flange](../images/look-after.jpg) |
 
-Exhaust headers at about 780 °C. The target shows three gaps at once: the pipe has to be dark at the flange, the heat needs a gradient, and the colour is cherry red, not orange. It also invented things: the hollow hose end and the bronze flanges are not to be followed.
+Exhaust headers at about 780 °C. The target shows three gaps at once: the pipe has to be dark at the flange, the heat needs a gradient, and the colour is cherry red, not orange. It also invented things: the hollow hose end and the bronze flanges are not to be followed. The third picture closes those gaps with a temperature that varies along the pipe, and keeps our own hose end and flanges. The target's soft sheen over the glow is still missing.
 
 Loop: **render → look target → gap list → change in code → same camera again**.
 

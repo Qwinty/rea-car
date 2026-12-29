@@ -63,9 +63,9 @@ Judges from two model families compare each version with the best one so far, wi
 
 A render of the car is turned into a photograph by an image generator, with the same camera and the same shapes. Next to each other, the two show what is missing. The generated picture is only a reference: it never ships, and it never decides a shape.
 
-| Our render | Generated reference |
-|---|---|
-| ![Exhaust pipes in even bright orange, like plastic](images/look-render.jpg) | ![The same pipes in cherry red, dark and stained near the flange](images/look-target.jpg) |
+| Our render | Generated reference | Our render, after |
+|---|---|---|
+| ![Exhaust pipes in even bright orange, like plastic](images/look-render.jpg) | ![The same pipes in cherry red, dark and stained near the flange](images/look-target.jpg) | ![The new render: cherry red pipes, dark and stained near the flange](images/look-after.jpg) |
 
 ### Sound without samples
 
